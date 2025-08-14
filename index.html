@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蔡簡古 - 數位雜誌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="main">
+        <div class="page-layout">
+            <!-- 主要內容區域 -->
+            <div class="content-area">
+                <div class="magazine-card">
+                    <div class="logo-container">
+                        <img src="attached_assets/choyningkat_logo_1755160163079.jpg" alt="蔡簡古" class="magazine-logo">
+                    </div>
+                    
+                    <div class="table-of-contents">
+                        <div class="toc-item" data-section="about">
+                            <span class="toc-text">關於</span>
+                            <span class="toc-number">01</span>
+                        </div>
+                        <div class="toc-item" data-section="departed">
+                            <span class="toc-text">離逝者</span>
+                            <span class="toc-number">02</span>
+                        </div>
+                        <div class="toc-item" data-section="education">
+                            <span class="toc-text">教育篇</span>
+                            <span class="toc-number">03</span>
+                        </div>
+                        <div class="toc-item" data-section="life-support">
+                            <span class="toc-text">生活的輔助</span>
+                            <span class="toc-number">04</span>
+                        </div>
+                        <div class="toc-item" data-section="conclusion">
+                            <span class="toc-text">結語</span>
+                            <span class="toc-number">05</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右側選單 -->
+            <aside class="right-menu">
+                <div class="vertical-tabs">
+                    <div class="vertical-tab active" data-section="catalog">
+                        <div class="tab-text">目</div>
+                        <div class="tab-text">錄</div>
+                    </div>
+                    <div class="vertical-tab" data-section="about">
+                        <div class="tab-text">關</div>
+                        <div class="tab-text">於</div>
+                    </div>
+                    <div class="vertical-tab" data-section="departed">
+                        <div class="tab-text">離</div>
+                        <div class="tab-text">逝</div>
+                        <div class="tab-text">者</div>
+                    </div>
+                    <div class="vertical-tab" data-section="education">
+                        <div class="tab-text">教</div>
+                        <div class="tab-text">育</div>
+                        <div class="tab-text">篇</div>
+                    </div>
+                    <div class="vertical-tab" data-section="life-support">
+                        <div class="tab-text">生</div>
+                        <div class="tab-text">活</div>
+                        <div class="tab-text">的</div>
+                        <div class="tab-text">輔</div>
+                        <div class="tab-text">助</div>
+                    </div>
+                    <div class="vertical-tab" data-section="conclusion">
+                        <div class="tab-text">結</div>
+                        <div class="tab-text">語</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- 圖片放大模態窗口 -->
+    <div id="imageModal" class="image-modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img class="modal-image" src="" alt="">
+            <div class="modal-info">
+                <span class="modal-title"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

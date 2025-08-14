@@ -1,0 +1,1088 @@
+/* 重置和基礎設定 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #333;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* 主要內容區域 */
+.main {
+    min-height: 100vh;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.content-area {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    max-width: calc(100vw - 60px);
+}
+
+/* 雜誌卡片樣式 */
+.magazine-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 3rem 2.5rem;
+    max-width: 480px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.magazine-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2c2c2c;
+    margin-bottom: 1rem;
+    letter-spacing: 0.1em;
+}
+
+.magazine-subtitle {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.05em;
+}
+
+.magazine-description {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+/* Logo容器和樣式 */
+.logo-container {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding: 1rem 0;
+}
+
+.magazine-logo {
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.magazine-logo:hover {
+    transform: scale(1.02);
+}
+
+/* 離逝者目錄樣式 */
+.departed-index {
+    padding: 2rem 0;
+}
+
+.departed-article-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.departed-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.departed-item:hover {
+    background: rgba(255, 255, 255, 0.95);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border-color: #e91e63;
+}
+
+.departed-text {
+    font-size: 1.2rem;
+    color: #333;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+}
+
+.departed-number {
+    font-size: 1rem;
+    color: #e91e63;
+    font-weight: 600;
+    min-width: 2.5rem;
+    text-align: center;
+    background: rgba(233, 30, 99, 0.1);
+    padding: 0.5rem;
+    border-radius: 8px;
+}
+
+/* 返回按鈕樣式 */
+/* 標題區域容器 */
+.title-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    gap: 1rem;
+}
+
+.back-button {
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.back-button:hover {
+    background: rgba(233, 30, 99, 0.9);
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(233, 30, 99, 0.3);
+}
+
+/* 目錄樣式 */
+.table-of-contents {
+    text-align: left;
+}
+
+.toc-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.toc-item:hover {
+    background: rgba(0, 0, 0, 0.02);
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    border-radius: 8px;
+}
+
+.toc-item:last-child {
+    border-bottom: none;
+}
+
+.toc-text {
+    font-size: 1.1rem;
+    color: #333;
+    font-weight: 400;
+}
+
+.toc-number {
+    font-size: 0.9rem;
+    color: #e91e63;
+    font-weight: 500;
+    min-width: 2rem;
+    text-align: right;
+}
+
+/* 文章內容樣式 */
+.article-content {
+    padding: 3rem 4rem;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    max-width: 800px;
+    width: 100%;
+    overflow-y: auto;
+}
+
+.article-content h1 {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+    color: #2c2c2c;
+    letter-spacing: 0.1em;
+    flex: 1;
+}
+
+.article-date {
+    text-align: center;
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.article-author {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 2rem;
+    letter-spacing: 0.05em;
+}
+
+.article-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.continue-reading {
+    color: #666;
+    font-style: italic;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+/* 文章網格 */
+.articles-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.article-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.article-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.article-card-content {
+    padding: 1.5rem;
+}
+
+.article-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    line-height: 1.4;
+    color: #333;
+}
+
+.article-card p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.article-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: #999;
+}
+
+/* 載入狀態 */
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    color: #666;
+    font-size: 1.1rem;
+}
+
+
+
+/* 響應式設計 */
+@media (max-width: 1024px) {
+    .content-area {
+        grid-template-columns: 1fr;
+        grid-template-rows: 40vh 60vh;
+        padding-right: 70px;
+    }
+    
+    .article-content {
+        padding: 2rem 1.5rem;
+    }
+    
+    .right-menu {
+        width: 60px;
+        min-width: 60px;
+        height: 100vh;
+        position: fixed;
+        right: 0;
+        top: 0;
+        z-index: 1000;
+    }
+}
+
+@media (max-width: 768px) {
+    .main {
+        padding: 0.5rem;
+    }
+    
+    .content-area {
+        padding: 0;
+        max-width: calc(100vw - 65px);
+    }
+    
+    .magazine-card {
+        padding: 2rem 1.5rem;
+        min-height: calc(100vh - 1rem);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        max-width: none;
+    }
+    
+    .magazine-title {
+        font-size: 2.8rem;
+        margin-bottom: 1rem;
+    }
+    
+    .magazine-subtitle {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .magazine-description {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+        line-height: 1.7;
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .table-of-contents {
+        flex-grow: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+    
+    .toc-item {
+        padding: 1.5rem 0;
+        margin-bottom: 0.8rem;
+        border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    }
+    
+    .toc-text {
+        font-size: 1.3rem;
+        font-weight: 500;
+    }
+    
+    .toc-number {
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+    
+    .article-content {
+        padding: 2rem 1.5rem;
+        min-height: calc(100vh - 1rem);
+        display: flex;
+        flex-direction: column;
+        max-width: none;
+    }
+    
+    .title-header {
+        gap: 0.8rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .back-button {
+        padding: 0.5rem 1rem;
+        font-size: 0.8rem;
+    }
+    
+    .article-content h1 {
+        font-size: 1.4rem;
+        margin: 0;
+    }
+    
+    .article-date {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .article-author {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .article-text {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+        text-align: left;
+    }
+    
+    .right-menu {
+        width: 55px;
+        min-width: 55px;
+    }
+    
+    .vertical-tab {
+        min-height: 75px;
+        padding: 0.4rem 0;
+    }
+    
+    .tab-text {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .main {
+        padding: 0.3rem;
+    }
+    
+    .content-area {
+        max-width: calc(100vw - 55px);
+    }
+    
+    .magazine-card {
+        padding: 1.5rem 1.2rem;
+        min-height: calc(100vh - 0.6rem);
+    }
+    
+    .magazine-title {
+        font-size: 2.5rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .magazine-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1.2rem;
+    }
+    
+    .magazine-description {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .toc-item {
+        padding: 1.3rem 0;
+        margin-bottom: 0.5rem;
+    }
+    
+    .toc-text {
+        font-size: 1.2rem;
+    }
+    
+    .toc-number {
+        font-size: 1rem;
+    }
+    
+    .article-content {
+        padding: 1.5rem 1.2rem;
+        min-height: calc(100vh - 0.6rem);
+    }
+    
+    .title-header {
+        gap: 0.6rem;
+        margin-bottom: 1rem;
+    }
+    
+    .back-button {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.75rem;
+    }
+    
+    .article-content h1 {
+        font-size: 1.2rem;
+        margin: 0;
+    }
+    
+    .article-text {
+        font-size: 1rem;
+        line-height: 1.75;
+        margin-bottom: 1.3rem;
+    }
+    
+    .right-menu {
+        width: 50px;
+        min-width: 50px;
+    }
+    
+    .vertical-tab {
+        min-height: 65px;
+        padding: 0.3rem 0;
+    }
+    
+    .tab-text {
+        font-size: 0.85rem;
+    }
+}
+
+/* 動畫效果 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* 錯誤狀態 */
+.error {
+    text-align: center;
+    color: #e91e63;
+    padding: 2rem;
+    font-size: 1.1rem;
+}
+
+.empty-state {
+    text-align: center;
+    color: #666;
+    padding: 3rem 1rem;
+    font-size: 1.1rem;
+}
+
+.empty-state h3 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* 右側選單 */
+.right-menu {
+    width: 60px;
+    min-width: 60px;
+    background: #fff;
+    border: 2px solid #333;
+    border-left: 8px solid #333;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+.index-content {
+    background: #fff;
+    height: 100%;
+}
+
+.vertical-tabs {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.vertical-tab {
+    background: #fff;
+    transition: all 0.2s ease;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    padding: 0.5rem 0;
+}
+
+.vertical-tab.active {
+    background: #333;
+    color: #fff;
+}
+
+.vertical-tab:hover {
+    background: #f5f5f5;
+}
+
+.vertical-tab.active:hover {
+    background: #333;
+}
+
+.vertical-tab:last-child {
+    border-bottom: none;
+}
+
+.vertical-tab:hover {
+    background: #f5f5f5;
+}
+
+.vertical-tab.active {
+    background: #e91e63;
+    color: white;
+}
+
+.vertical-tab.active::before {
+    content: '';
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid #e91e63;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    z-index: 10;
+}
+
+.tab-text {
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.2;
+    color: #333;
+    transition: color 0.2s ease;
+}
+
+.vertical-tab.active .tab-text {
+    color: #fff;
+}
+
+/* 離逝者頁面樣式 */
+.departed-section {
+    text-align: center;
+    padding: 2rem;
+}
+
+.departed-gallery {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.book-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    height: 600px;
+    perspective: 1200px;
+    cursor: grab;
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.book-page {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3), 
+                inset 0 0 10px rgba(255, 255, 255, 0.1);
+    border: 3px solid #fff;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    transform-origin: left center;
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+                box-shadow 0.8s ease;
+}
+
+.book-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        90deg, 
+        transparent 0%, 
+        rgba(0, 0, 0, 0.1) 2%, 
+        rgba(0, 0, 0, 0.05) 8%, 
+        transparent 15%
+    );
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.book-page.active::before {
+    opacity: 1;
+}
+
+/* 預設頁面狀態 */
+.book-page {
+    transform: rotateY(0deg);
+}
+
+/* 確保翻頁動畫期間頁面的背面不可見 */
+.book-page.flipping-away {
+    backface-visibility: hidden;
+}
+
+/* 翻頁動畫效果 */
+.book-page.flipping-away {
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4), 
+                inset 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.book-page.flipping-away::before {
+    opacity: 0.7;
+    background: linear-gradient(
+        90deg, 
+        rgba(0, 0, 0, 0.2) 0%, 
+        rgba(0, 0, 0, 0.1) 30%, 
+        rgba(0, 0, 0, 0.05) 60%, 
+        transparent 100%
+    );
+}
+
+/* 當前活躍頁面的樣式 */
+.book-page.active {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35), 
+                inset 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+/* 非活躍頁面的樣式 */
+.book-page:not(.active) {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* 確保翻頁時頁面層級正確 */
+.book-page.active {
+    z-index: 2 !important;
+}
+
+.book-page.flipping-away {
+    z-index: 3 !important;
+}
+
+.departed-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 9px;
+    user-select: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.departed-image:hover {
+    transform: scale(1.02);
+}
+
+.departed-image:active {
+    transform: scale(0.98);
+}
+
+.swipe-instruction {
+    margin-top: 1.5rem;
+    color: #666;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.swipe-instruction p {
+    margin: 0;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    display: inline-block;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.swipe-instruction p::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.6), 
+        transparent
+    );
+    transition: left 0.5s ease;
+}
+
+.swipe-instruction p:hover::before {
+    left: 100%;
+}
+
+.swipe-instruction p:hover {
+    background: rgba(255, 255, 255, 0.95);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 頁面指示器 */
+.page-indicator {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.indicator-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.indicator-dot.active {
+    background: #e91e63;
+    transform: scale(1.2);
+    border-color: rgba(233, 30, 99, 0.3);
+    box-shadow: 0 0 10px rgba(233, 30, 99, 0.4);
+}
+
+.indicator-dot:hover:not(.active) {
+    background: rgba(0, 0, 0, 0.5);
+    transform: scale(1.1);
+}
+
+/* 圖片放大模態窗口 */
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(10px);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.image-modal.active {
+    display: flex;
+    opacity: 1;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.modal-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+    transform: scale(0.8);
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.image-modal.active .modal-image {
+    transform: scale(1);
+}
+
+.modal-close {
+    position: absolute;
+    top: -50px;
+    right: -10px;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.modal-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.modal-info {
+    position: absolute;
+    bottom: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    text-align: center;
+    font-size: 0.9rem;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+/* 手機版模態窗口優化 */
+@media (max-width: 768px) {
+    .image-modal.active {
+        padding: 1rem;
+    }
+    
+    .modal-close {
+        top: -40px;
+        right: 0;
+        font-size: 1.5rem;
+        width: 35px;
+        height: 35px;
+    }
+    
+    .modal-info {
+        bottom: -50px;
+        font-size: 0.8rem;
+        padding: 0.4rem 0.8rem;
+    }
+}
+
+/* 手機版離逝者頁面樣式 */
+@media (max-width: 768px) {
+    .book-container {
+        height: 70vh;
+        max-width: 90vw;
+        perspective: 1000px;
+    }
+    
+    .departed-section {
+        padding: 1.5rem 1rem;
+        min-height: calc(100vh - 1rem);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .departed-gallery {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .swipe-instruction p {
+        background: rgba(255, 255, 255, 0.95);
+        font-weight: 500;
+    }
+}
+
+@media (max-width: 480px) {
+    .book-container {
+        height: 65vh;
+        max-width: 95vw;
+        perspective: 900px;
+    }
+    
+    .swipe-instruction {
+        margin-top: 1rem;
+    }
+    
+    .swipe-instruction p {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+        font-weight: 500;
+    }
+    
+    .book-page {
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        border: 2px solid #fff;
+    }
+    
+    /* Logo手機版樣式 */
+    .logo-container {
+        margin-bottom: 2rem;
+        padding: 0.5rem 0;
+    }
+    
+    .magazine-logo {
+        max-height: 250px;
+    }
+    
+    /* 離逝者目錄手機版樣式 */
+    .departed-item {
+        padding: 1rem 1.5rem;
+        margin: 0 0.5rem;
+    }
+    
+    .departed-text {
+        font-size: 1.1rem;
+    }
+    
+    .departed-number {
+        min-width: 2rem;
+        padding: 0.4rem;
+        font-size: 0.9rem;
+    }
+    
+    /* 返回按鈕手機版樣式 */
+    .back-button {
+        top: 1rem;
+        left: 1rem;
+        padding: 0.6rem 1.2rem;
+        font-size: 0.8rem;
+    }
+}

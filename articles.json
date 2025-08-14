@@ -1,0 +1,64 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "城市漫步：探索台北的隱藏角落",
+      "description": "在這個快節奏的時代，我們往往忽略了身邊的美好。跟隨我們的腳步，一起發現台北那些被遺忘的美麗角落，感受城市的溫度與人情味。",
+      "image": "https://images.unsplash.com/photo-1570284613060-766c33850e00?w=800&h=400&fit=crop",
+      "category": "城市生活",
+      "author": "林小美",
+      "date": "2025-08-10",
+      "readTime": "8"
+    },
+    {
+      "id": 2,
+      "title": "極簡主義的生活美學",
+      "description": "少即是多的生活哲學，如何在繁雜的世界中找到內心的平靜，打造屬於自己的極簡空間。",
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=200&fit=crop",
+      "category": "生活風格",
+      "author": "王大明",
+      "date": "2025-08-09",
+      "readTime": "6"
+    },
+    {
+      "id": 3,
+      "title": "咖啡文化與慢生活",
+      "description": "一杯好咖啡背後的故事，從產地到杯中，感受咖啡帶來的慢生活節奏。",
+      "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=400&h=200&fit=crop",
+      "category": "美食",
+      "author": "陳咖啡",
+      "date": "2025-08-08",
+      "readTime": "5"
+    },
+    {
+      "id": 4,
+      "title": "當代藝術的數位革命",
+      "description": "科技如何改變藝術創作，探索數位時代下藝術家的創新表達方式。",
+      "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=200&fit=crop",
+      "category": "藝術",
+      "author": "張藝術",
+      "date": "2025-08-07",
+      "readTime": "7"
+    },
+    {
+      "id": 5,
+      "title": "可持續時尚的新潮流",
+      "description": "環保與時尚的完美結合，探討如何在追求美麗的同時守護我們的地球。",
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&h=200&fit=crop",
+      "category": "時尚",
+      "author": "李時尚",
+      "date": "2025-08-06",
+      "readTime": "6"
+    },
+    {
+      "id": 6,
+      "title": "手作工藝的溫度",
+      "description": "在機械化生產的時代，手作工藝如何保持其獨特魅力，傳承匠人精神。",
+      "image": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=400&h=200&fit=crop",
+      "category": "工藝",
+      "author": "黃工藝",
+      "date": "2025-08-05",
+      "readTime": "5"
+    }
+  ]
+}
